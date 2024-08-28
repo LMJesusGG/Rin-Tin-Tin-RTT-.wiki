@@ -14,20 +14,29 @@
 
 ## Introducción ##
 
-Palabras clave
+Los robots de combate, comúnmente conocidos por su nombre en inglés Battlebots, son objetivo de interés general en las comunidades interesadas en la mecánica y electrónica. 
 
-Poster o brochure
+El equipo de trabajo motivado por este mismo interés planteó fabricar un modelo de media fidelidad del legendario Minotaur, un modelo tipo Drum Spinner de control a distancia que funcione con una ESP32 Wroom 32 como su cerebro, conectada vía bluetooth a una App de celular que se encargue de la dirección de la carroza y de la activación del Tambor de ataque. 
 
-Imagen tipo banner de la implementación del proyecto (resultado final)
+El hardware del robot será conectado y ensamblado a una PCB diseñada por el equipo de trabajo
 
-Vídeo del proyecto: Deberá crear un vídeo y subirlo a una plataforma como puede ser Youtube, explicando del proyecto lo siguiente:
+## Palabras clave ##
 
-La problemática
+* ESP32 Wroom 32
+* Battlebot
+* Control a distancia 
+* Diseño de PCB
+* Drum Spinner 
+* Programación en microPython 
+* Android
+* Bluetooth
 
-La solución planteada (los módulos usados)
+***
+## Poster Ingenia Futuro ##
 
-El criterio que tuvo para las decisiones tomadas
+***
+## Banner de la implementación del proyecto (resultado final) ## 
 
-El funcionamiento del proyecto desde el punto de vista del usuario
-
-Recomendaciones y conclusiones
+***
+## Vídeo del proyecto: ##
+***
