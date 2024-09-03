@@ -1,1 +1,0 @@
-RTT es un proyecto de la Universidad Nacional de Colombia a cargo de los estudiantes Erick Alvarez, Malcom Carrillo y Jesús Garnica, para la materia de taller de electrónica.
